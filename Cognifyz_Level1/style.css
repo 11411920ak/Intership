@@ -1,0 +1,136 @@
+/*Created by Ankit Kumar  */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #9dd0ea;
+}
+
+nav{
+    background-color: #333;
+    padding: 10px;;
+}
+nav a{
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    color:yellow;
+}
+img{
+    margin-top: 20px;
+    border-radius: 10px;
+    
+    
+    
+}
+form{
+    margin-top: 20px;
+}
+input{
+    padding: 8px; 
+}
+
+button{
+    padding: 8px 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor:pointer;
+}
+button:hover{
+    background-color: darkblue;
+}
+div{
+    margin-top: 6px;
+    padding: 6px;
+    background-color: #504d4d;
+    color: rgb(253, 253, 253);
+    text-align: center;
+}
+
+/* Contact Section Styles */
+.contact-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgb(198, 171, 253);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-description {
+    text-align: center;
+    color: hsl(0, 4%, 5%);
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.contact-image {
+    width: 100%;
+    max-width: 550px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 0 auto 25px;
+    display: block;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #c0ed92;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    padding: 12px 30px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
